@@ -8,6 +8,14 @@ bin/hugo/
 *.ini
 *.bak
 
+# Übrige Betriebsdaten einer hier laufenden Installation (das Packaging lässt
+# sie stehen, siehe PROTECT_BACKEND in scripts/packaging.sh): Benutzerkonten,
+# anwenderspezifischer Bootstrap und liegen gebliebene Zwischendateien des
+# Konfigurationsschreibens.
+backend/users/
+backend/custom/custom.php
+.hugocfg*
+
 # Werkzeugkonfiguration der Entwicklungsumgebung. Sie entsteht, sobald hier
 # Claude Code läuft, und wird vom Packaging nicht entfernt — ohne diese Regel
 # nähme das `git add -A` in Schritt 6 sie auf. `.mcp.json` enthält Zugangsdaten
